@@ -30,3 +30,6 @@ Flutter · Dart · React · Node.js / Express · SQLite · HTML / CSS / JavaScri
 
 Have a project in mind — a store, a website, or a custom application? Reach out.
 🌐 **Website:** [roventis.dpdns.org](https://roventis.dpdns.org)
+
+We build retail and point-of-sale systems, e-commerce platforms, business websites, and custom applications — get in touch to discuss your project.
+
