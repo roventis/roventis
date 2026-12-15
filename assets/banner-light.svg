@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Roventis Technologies — Software for modern businesses">
+  <title>Roventis Technologies — Software for modern businesses</title>
+  <rect width="1200" height="300" fill="#F8FAFC"/>
+  <line x1="900" y1="0" x2="900" y2="300" stroke="#2563EB" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="950" y1="0" x2="950" y2="300" stroke="#2563EB" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="1000" y1="0" x2="1000" y2="300" stroke="#2563EB" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="1050" y1="0" x2="1050" y2="300" stroke="#2563EB" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="1100" y1="0" x2="1100" y2="300" stroke="#2563EB" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="1150" y1="0" x2="1150" y2="300" stroke="#2563EB" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="1200" y1="0" x2="1200" y2="300" stroke="#2563EB" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="880" y1="0" x2="1200" y2="0" stroke="#14B8A6" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="880" y1="50" x2="1200" y2="50" stroke="#14B8A6" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="880" y1="100" x2="1200" y2="100" stroke="#14B8A6" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="880" y1="150" x2="1200" y2="150" stroke="#14B8A6" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="880" y1="200" x2="1200" y2="200" stroke="#14B8A6" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="880" y1="250" x2="1200" y2="250" stroke="#14B8A6" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="880" y1="300" x2="1200" y2="300" stroke="#14B8A6" stroke-opacity="0.07" stroke-width="1"/>
+  <circle cx="1085" cy="72" r="46" fill="none" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="1085" cy="72" r="26" fill="none" stroke="#2563EB" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="80" y="86" width="56" height="5" rx="2.5" fill="#14B8A6"/>
+  <text x="80" y="148" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#0F172A">Roventis Technologies</text>
+  <text x="82" y="192" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#2563EB">Software for modern businesses</text>
+  <text x="82" y="230" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#64748B">Web · Mobile · Custom applications · Retail &amp; POS</text>
+  <rect x="0" y="296" width="1200" height="4" fill="#14B8A6"/>
+</svg>
