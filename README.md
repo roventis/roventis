@@ -2,7 +2,7 @@
 
 **Software for modern businesses — web, mobile, and custom applications.**
 
-Roventis Technologies is a software company based in Bengaluru, Karnataka, India. We build practical, well-crafted software: retail and point-of-sale systems, e-commerce platforms, and websites for businesses and their clients.
+Roventis Technologies is a software company based in Mandya, Karnataka, India. We build practical, well-crafted software: retail and point-of-sale systems, e-commerce platforms, and websites for businesses and their clients.
 
 ## What we build
 
