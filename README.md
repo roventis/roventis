@@ -13,13 +13,15 @@
   <img alt="Location: Mandya, Karnataka, India" src="https://img.shields.io/badge/Location-Mandya%2C%20Karnataka-64748B?style=for-the-badge&logo=googlemaps&logoColor=white">
 </p>
 
-<img alt="Section divider" src="assets/divider.svg" width="100%">
-
 ## About
 
 Roventis Technologies is a software company based in Mandya, Karnataka, India. We build practical, well-crafted software: retail and point-of-sale systems, e-commerce platforms, and websites for businesses and their clients.
 
 ## What we build
+
+<p align="center">
+  <img alt="What we build: Retail and POS (roventis-retail), E-Commerce demo (demo-ecommerce-store), Websites (roventis-technologies)" src="assets/products.svg" width="100%">
+</p>
 
 ### Retail & Point of Sale
 
@@ -64,6 +66,10 @@ Roventis Technologies is a software company based in Mandya, Karnataka, India. W
 </p>
 
 ## How we work
+
+<p align="center">
+  <img alt="How we work: 1 Understand, 2 Build, 3 Refine" src="assets/process.svg" width="100%">
+</p>
 
 1. **Understand** — we learn how your business works and what the software needs to do.
 2. **Build** — we design and develop a practical first version you can actually use.

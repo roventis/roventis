@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="What we build: Retail and POS, E-Commerce demo, Websites">
+  <title>What we build</title>
+  <style>
+    .card { animation: cardin 0.7s ease-out 1 both; }
+    .ctitle { font-family: Inter, Segoe UI, Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 700; fill: #2563EB; }
+    .cbody { font-family: Inter, Segoe UI, Helvetica, Arial, sans-serif; font-size: 20px; fill: #64748B; }
+    .crepo { font-family: Inter, Segoe UI, Helvetica, Arial, sans-serif; font-size: 16px; fill: #14B8A6; }
+    @keyframes cardin { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="card" style="animation-delay:0.00s">
+    <rect x="30" y="20" width="365" height="220" rx="16" fill="#2563EB" opacity="0.08"/>
+    <rect x="30" y="20" width="365" height="220" rx="16" fill="none" stroke="#2563EB" stroke-opacity="0.45" stroke-width="1.5"/>
+    <g transform="translate(82,78)"><rect x="-14" y="-10" width="28" height="20" rx="3" fill="none" stroke="#2563EB" stroke-width="3"/><path d="M-14 -2h28" stroke="#2563EB" stroke-width="3"/></g>
+    <text class="ctitle" x="122" y="88">Retail &amp; POS</text>
+    <text class="cbody" x="66" y="140">Offline-first desktop POS,</text>
+    <text class="cbody" x="66" y="168">GST billing in INR</text>
+    <text class="crepo" x="66" y="212">github.com/roventis/roventis-retail</text>
+  </g>
+  <g class="card" style="animation-delay:0.15s">
+    <rect x="425" y="20" width="365" height="220" rx="16" fill="#14B8A6" opacity="0.08"/>
+    <rect x="425" y="20" width="365" height="220" rx="16" fill="none" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.5"/>
+    <g transform="translate(477,78)"><path d="M-16 -8h4l4 18h20l4-14H-8" fill="none" stroke="#14B8A6" stroke-width="3" stroke-linejoin="round"/><circle cx="-2" cy="16" r="3" fill="#14B8A6"/><circle cx="12" cy="16" r="3" fill="#14B8A6"/></g>
+    <text class="ctitle" x="517" y="88">E-Commerce (Demo)</text>
+    <text class="cbody" x="461" y="140">Full-stack B2C storefront</text>
+    <text class="cbody" x="461" y="168">for India, INR + GST</text>
+    <text class="crepo" x="461" y="212">github.com/roventis/demo-ecommerce-store</text>
+  </g>
+  <g class="card" style="animation-delay:0.30s">
+    <rect x="820" y="20" width="365" height="220" rx="16" fill="#2563EB" opacity="0.08"/>
+    <rect x="820" y="20" width="365" height="220" rx="16" fill="none" stroke="#2563EB" stroke-opacity="0.45" stroke-width="1.5"/>
+    <g transform="translate(872,78)"><circle r="15" fill="none" stroke="#2563EB" stroke-width="3"/><path d="M-15 0h30M0 -15c6 6 6 24 0 30M0 -15c-6 6-6 24 0 30" fill="none" stroke="#2563EB" stroke-width="2.5"/></g>
+    <text class="ctitle" x="912" y="88">Websites</text>
+    <text class="cbody" x="856" y="140">Company and client websites,</text>
+    <text class="cbody" x="856" y="168">resorts to convention halls</text>
+    <text class="crepo" x="856" y="212">github.com/roventis/roventis-technologies</text>
+  </g>
+</svg>
