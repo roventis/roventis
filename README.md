@@ -38,3 +38,10 @@ We build retail and point-of-sale systems, e-commerce platforms, business websit
 
 We work with retail businesses, hospitality and events venues, and growing companies that need practical software — from point-of-sale systems and online stores to business websites and custom applications.
 
+
+
+## Our Process
+
+1. **Understand** — we learn how your business works and what the software needs to do.
+2. **Build** — we design and develop a practical first version you can actually use.
+3. **Refine** — we improve it with your feedback, then deploy and support it.
