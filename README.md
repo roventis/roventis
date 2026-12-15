@@ -33,3 +33,8 @@ Have a project in mind — a store, a website, or a custom application? Reach ou
 
 We build retail and point-of-sale systems, e-commerce platforms, business websites, and custom applications — get in touch to discuss your project.
 
+
+## Who We Work With
+
+We work with retail businesses, hospitality and events venues, and growing companies that need practical software — from point-of-sale systems and online stores to business websites and custom applications.
+
