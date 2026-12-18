@@ -8,7 +8,7 @@
 <p align="center"><strong>Software for modern businesses — web, mobile, and custom applications.</strong></p>
 
 <p align="center">
-  <a href="https://roventis.dpdns.org"><img alt="Website: roventis.dpdns.org" src="https://img.shields.io/badge/Website-roventis.dpdns.org-2563EB?style=for-the-badge"></a>
+  <a href="https://roventistechnologies.gt.tc"><img alt="Website: roventistechnologies.gt.tc" src="https://img.shields.io/badge/Website-roventistechnologies.gt.tc-2563EB?style=for-the-badge"></a>
   <a href="mailto:roventistechnologies@gmail.com"><img alt="Email: roventistechnologies@gmail.com" src="https://img.shields.io/badge/Email-roventistechnologies%40gmail.com-14B8A6?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <img alt="Location: Mandya, Karnataka, India" src="https://img.shields.io/badge/Location-Mandya%2C%20Karnataka-64748B?style=for-the-badge&logo=googlemaps&logoColor=white">
 </p>
@@ -85,7 +85,7 @@ Have a project in mind — a store, a website, or a custom application? Reach ou
 
 <p align="center">
   <a href="mailto:roventistechnologies@gmail.com"><img alt="Email Roventis Technologies" src="https://img.shields.io/badge/Email%20us-roventistechnologies%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://roventis.dpdns.org"><img alt="Visit the Roventis Technologies website" src="https://img.shields.io/badge/Visit-roventis.dpdns.org-14B8A6?style=for-the-badge"></a>
+  <a href="https://roventistechnologies.gt.tc"><img alt="Visit the Roventis Technologies website" src="https://img.shields.io/badge/Visit-roventistechnologies.gt.tc-14B8A6?style=for-the-badge"></a>
 </p>
 
 <!-- TODO(owner): add a contact-form link here if you want one; none added yet. -->
